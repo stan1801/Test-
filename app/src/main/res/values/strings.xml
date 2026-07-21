@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">T-Beam Control</string>
+
+    <string name="status_disconnected">Nicht verbunden</string>
+    <string name="status_connecting">Verbinde…</string>
+    <string name="status_connected">Verbunden mit %1$s</string>
+
+    <string name="refresh">Aktualisieren</string>
+    <string name="scan_new_devices">Neue Geräte suchen</string>
+    <string name="scanning">Suche läuft…</string>
+    <string name="connect">Verbinden</string>
+    <string name="disconnect">Trennen</string>
+    <string name="paired">gekoppelt</string>
+
+    <string name="log_title">Verlauf</string>
+    <string name="command_hint">Befehl eingeben…</string>
+    <string name="send">Senden</string>
+
+    <string name="no_device_selected">Bitte zuerst ein Gerät auswählen.</string>
+    <string name="not_connected">Nicht verbunden.</string>
+    <string name="bluetooth_not_supported">Dieses Gerät unterstützt kein Bluetooth.</string>
+    <string name="permissions_required">Bluetooth-Berechtigungen werden benötigt, um Geräte zu suchen und zu verbinden.</string>
+
+    <string name="log_device_found">Gerät gefunden: %1$s</string>
+    <string name="log_connected">Verbunden mit %1$s</string>
+    <string name="log_disconnected">Verbindung getrennt.</string>
+    <string name="log_connection_failed">Verbindung fehlgeschlagen: %1$s</string>
+</resources>
